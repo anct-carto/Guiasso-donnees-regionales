@@ -11,11 +11,11 @@ window.MAP_CONFIG = {
     corse: "https://guid-asso-corse.gogocarto.fr/map#/carte/@42.18,7.60,8z?cat=all",
     grandest: "https://guidasso-grand-est.gogocarto.fr/map#/carte/@48.74,5.81,7z?cat=all",
     guadeloupe: "https://guid-asso-guadeloupe.gogocarto.fr/map#/carte/@16.18,-61.41,9z?cat=all",
-    guyane: "",
+    //guyane: "", on indique pas de lien, car la Guyane n'a pas encore déployé le dispositif
     hautsdefrance: "https://cdonline.articque.com/share/display/guidasso-hdf",
     iledefrance: "https://guidasso-iledefrance.gogocarto.fr/map#/carte/@48.69,2.61,8z?cat=all",
     lareunion: "https://guidassorun.gogocarto.fr/map#/carte/@-21.131,55.414,11z?cat=all",
-    martinique: "",
+    martinique: "https://www.guidassomartinique.org/",
     mayotte: "https://www.cress-mayotte.org/le-reseau-guidasso/",
     normandie: "https://guid-asso-normandie.gogocarto.fr/map#/carte/@49.13,-0.09,7z?cat=all",
     nouvelleaquitaine: "https://guidasso-nouvelleaquitaine.fr/cartographie/",
