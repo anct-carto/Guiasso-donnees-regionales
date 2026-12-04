@@ -17,7 +17,7 @@
   const OM = new Set([
     "guadeloupe",
     "martinique",
-    "guyane",
+    //"guyane",
     "lareunion",
     "mayotte"
   ]);
